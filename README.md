@@ -45,7 +45,7 @@ This is a Task Management System built using Laravel 12 with Breeze authenticati
 ##  Installation
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/Asha-asr/task-management.git
 cd task-management
 composer install
 npm install
